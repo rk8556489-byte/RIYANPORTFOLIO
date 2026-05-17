@@ -1,0 +1,460 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Riyan Tahir | AI Engineer & Intelligent Systems Enthusiast</title>
+  <meta name="description" content="Portfolio of Riyan Tahir — AI Engineer building smart AI-powered solutions for real-world problems." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800;900&family=Orbitron:wght@400;700;900&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css" />
+  <link rel="stylesheet" href="https://unpkg.com/aos@2.3.1/dist/aos.css" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <!-- Loading Screen -->
+  <div id="loader">
+    <div class="loader-content">
+      <div class="loader-ring"></div>
+      <div class="loader-ring loader-ring-2"></div>
+      <div class="loader-ring loader-ring-3"></div>
+      <div class="loader-text">INITIALIZING<span class="dots"></span></div>
+      <div class="loader-name">RIYAN TAHIR</div>
+    </div>
+  </div>
+
+  <!-- Custom Cursor -->
+  <div id="cursor"></div>
+  <div id="cursor-trail"></div>
+
+  <!-- Navbar -->
+  <nav id="navbar">
+    <div class="nav-container">
+      <div class="nav-logo">
+        <span class="logo-bracket">&lt;</span>RT<span class="logo-bracket">/&gt;</span>
+      </div>
+      <ul class="nav-links" id="nav-links">
+        <li><a href="#home" class="nav-link">Home</a></li>
+        <li><a href="#about" class="nav-link">About</a></li>
+        <li><a href="#skills" class="nav-link">Skills</a></li>
+        <li><a href="#experience" class="nav-link">Experience</a></li>
+        <li><a href="#projects" class="nav-link">Projects</a></li>
+        <li><a href="#education" class="nav-link">Education</a></li>
+        <li><a href="#contact" class="nav-link">Contact</a></li>
+      </ul>
+      <div class="nav-cta">
+        <a href="resume.pdf" download class="btn-nav">Download CV</a>
+      </div>
+      <button class="hamburger" id="hamburger" aria-label="Menu">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </nav>
+
+  <!-- Hero Section -->
+  <section id="home" class="hero">
+    <canvas id="neural-canvas"></canvas>
+    <div id="particles-hero"></div>
+    <div class="hero-content">
+      <div class="hero-badge" data-aos="fade-down">
+        <span class="badge-dot"></span> Available for Opportunities
+      </div>
+      <h1 class="hero-title" data-aos="fade-up" data-aos-delay="100">
+        <span class="title-line">AI Engineer &</span>
+        <span class="title-line gradient-text">Intelligent Systems</span>
+        <span class="title-line">Enthusiast</span>
+      </h1>
+      <p class="hero-sub" data-aos="fade-up" data-aos-delay="200">
+        Building smart AI-powered solutions for real-world problems.
+      </p>
+      <div class="hero-btns" data-aos="fade-up" data-aos-delay="300">
+        <a href="#projects" class="btn-primary"><i class="fas fa-rocket"></i> View Projects</a>
+        <a href="resume.pdf" download class="btn-secondary"><i class="fas fa-download"></i> Download CV</a>
+        <a href="#contact" class="btn-ghost"><i class="fas fa-paper-plane"></i> Contact Me</a>
+      </div>
+      <div class="hero-stats" data-aos="fade-up" data-aos-delay="400">
+        <div class="stat"><span class="stat-num" data-target="5">0</span><span>+</span><p>Projects</p></div>
+        <div class="stat-divider"></div>
+        <div class="stat"><span class="stat-num" data-target="13">0</span><span>+</span><p>Skills</p></div>
+        <div class="stat-divider"></div>
+        <div class="stat"><span class="stat-num" data-target="5">0</span><span>+</span><p>Years Study</p></div>
+      </div>
+    </div>
+    <div class="hero-profile" data-aos="fade-left" data-aos-delay="200">
+      <div class="profile-glow"></div>
+      <div class="profile-ring profile-ring-1"></div>
+      <div class="profile-ring profile-ring-2"></div>
+      <div class="profile-card">
+        <img src="profile.jpg" alt="Riyan Tahir" class="profile-img" />
+        <div class="profile-info">
+          <h3>Riyan Tahir</h3>
+          <p>AI Engineer</p>
+          <div class="profile-tags">
+            <span>ML</span><span>Python</span><span>AI</span>
+          </div>
+        </div>
+        <div class="profile-orbit">
+          <div class="orbit-item orbit-1"><i class="fab fa-python"></i></div>
+          <div class="orbit-item orbit-2"><i class="fas fa-brain"></i></div>
+          <div class="orbit-item orbit-3"><i class="fas fa-microchip"></i></div>
+        </div>
+      </div>
+    </div>
+    <div class="scroll-indicator">
+      <div class="scroll-mouse"><div class="scroll-wheel"></div></div>
+      <span>Scroll Down</span>
+    </div>
+  </section>
+
+  <!-- About Section -->
+  <section id="about" class="about section">
+    <div class="container">
+      <div class="section-header" data-aos="fade-up">
+        <span class="section-tag">Get to Know Me</span>
+        <h2 class="section-title">About <span class="gradient-text">Me</span></h2>
+        <div class="section-line"></div>
+      </div>
+      <div class="about-grid">
+        <div class="about-visual" data-aos="fade-right">
+          <div class="about-img-wrap">
+            <img src="profile.jpg" alt="Riyan Tahir" />
+            <div class="about-img-overlay"></div>
+          </div>
+          <div class="about-card-float glass-card">
+            <i class="fas fa-graduation-cap"></i>
+            <div>
+              <strong>BSc AI Engineering</strong>
+              <span>Pak Austria KPK</span>
+            </div>
+          </div>
+          <div class="about-card-float about-card-float-2 glass-card">
+            <i class="fas fa-map-marker-alt"></i>
+            <div>
+              <strong>Mansehra, KPK</strong>
+              <span>Pakistan</span>
+            </div>
+          </div>
+        </div>
+        <div class="about-text" data-aos="fade-left">
+          <p class="about-intro">Hey there! I'm <span class="highlight">Riyan Tahir</span>, a passionate AI Engineer on a mission to build intelligent systems that solve real-world problems.</p>
+          <p>I'm deeply fascinated by <span class="highlight">Machine Learning</span> and <span class="highlight">Intelligent Systems</span>. From training models to analyzing data, I love every step of the AI pipeline.</p>
+          <p>As a motivated learner and creative problem solver, I combine technical precision with analytical thinking to turn complex challenges into elegant solutions.</p>
+          <div class="about-traits">
+            <div class="trait"><i class="fas fa-check-circle"></i> Machine Learning Enthusiast</div>
+            <div class="trait"><i class="fas fa-check-circle"></i> Data-Driven Problem Solver</div>
+            <div class="trait"><i class="fas fa-check-circle"></i> Continuous Learner</div>
+            <div class="trait"><i class="fas fa-check-circle"></i> AI & Technology Advocate</div>
+          </div>
+          <div class="about-cta">
+            <a href="#contact" class="btn-primary">Let's Connect <i class="fas fa-arrow-right"></i></a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Skills Section -->
+  <section id="skills" class="skills section">
+    <div class="container">
+      <div class="section-header" data-aos="fade-up">
+        <span class="section-tag">What I Know</span>
+        <h2 class="section-title">My <span class="gradient-text">Skills</span></h2>
+        <div class="section-line"></div>
+      </div>
+      <div class="skills-categories">
+        <div class="skill-category" data-aos="fade-up" data-aos-delay="100">
+          <h3 class="category-title"><i class="fas fa-code"></i> Programming Languages</h3>
+          <div class="skills-grid">
+            <div class="skill-card glass-card" data-skill="90"><div class="skill-icon"><i class="fab fa-python"></i></div><span>Python</span><div class="skill-bar"><div class="skill-fill" style="--target:90%"></div></div></div>
+            <div class="skill-card glass-card" data-skill="80"><div class="skill-icon cpp-icon">C++</div><span>C++</span><div class="skill-bar"><div class="skill-fill" style="--target:80%"></div></div></div>
+            <div class="skill-card glass-card" data-skill="75"><div class="skill-icon"><i class="fab fa-java"></i></div><span>Java</span><div class="skill-bar"><div class="skill-fill" style="--target:75%"></div></div></div>
+          </div>
+        </div>
+        <div class="skill-category" data-aos="fade-up" data-aos-delay="200">
+          <h3 class="category-title"><i class="fas fa-globe"></i> Web Technologies</h3>
+          <div class="skills-grid">
+            <div class="skill-card glass-card" data-skill="85"><div class="skill-icon"><i class="fab fa-html5"></i></div><span>HTML</span><div class="skill-bar"><div class="skill-fill" style="--target:85%"></div></div></div>
+            <div class="skill-card glass-card" data-skill="80"><div class="skill-icon"><i class="fab fa-css3-alt"></i></div><span>CSS</span><div class="skill-bar"><div class="skill-fill" style="--target:80%"></div></div></div>
+            <div class="skill-card glass-card" data-skill="70"><div class="skill-icon"><i class="fab fa-js-square"></i></div><span>JavaScript</span><div class="skill-bar"><div class="skill-fill" style="--target:70%"></div></div></div>
+          </div>
+        </div>
+        <div class="skill-category" data-aos="fade-up" data-aos-delay="300">
+          <h3 class="category-title"><i class="fas fa-database"></i> Databases & Tools</h3>
+          <div class="skills-grid">
+            <div class="skill-card glass-card" data-skill="75"><div class="skill-icon"><i class="fas fa-database"></i></div><span>MySQL</span><div class="skill-bar"><div class="skill-fill" style="--target:75%"></div></div></div>
+            <div class="skill-card glass-card" data-skill="70"><div class="skill-icon sql-icon">SQL</div><span>SQL Server</span><div class="skill-bar"><div class="skill-fill" style="--target:70%"></div></div></div>
+            <div class="skill-card glass-card" data-skill="85"><div class="skill-icon"><i class="fab fa-git-alt"></i></div><span>Git</span><div class="skill-bar"><div class="skill-fill" style="--target:85%"></div></div></div>
+          </div>
+        </div>
+        <div class="skill-category" data-aos="fade-up" data-aos-delay="400">
+          <h3 class="category-title"><i class="fas fa-brain"></i> AI & Data Science</h3>
+          <div class="skills-grid">
+            <div class="skill-card glass-card" data-skill="80"><div class="skill-icon"><i class="fas fa-robot"></i></div><span>Machine Learning</span><div class="skill-bar"><div class="skill-fill" style="--target:80%"></div></div></div>
+            <div class="skill-card glass-card" data-skill="75"><div class="skill-icon"><i class="fas fa-chart-bar"></i></div><span>Data Analysis</span><div class="skill-bar"><div class="skill-fill" style="--target:75%"></div></div></div>
+            <div class="skill-card glass-card" data-skill="78"><div class="skill-icon"><i class="fas fa-microchip"></i></div><span>AI Fundamentals</span><div class="skill-bar"><div class="skill-fill" style="--target:78%"></div></div></div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Experience Section -->
+  <section id="experience" class="experience section">
+    <div class="container">
+      <div class="section-header" data-aos="fade-up">
+        <span class="section-tag">My Journey</span>
+        <h2 class="section-title">Experience & <span class="gradient-text">Training</span></h2>
+        <div class="section-line"></div>
+      </div>
+      <div class="timeline">
+        <div class="timeline-item" data-aos="fade-right">
+          <div class="timeline-dot"><i class="fas fa-brain"></i></div>
+          <div class="timeline-card glass-card">
+            <div class="timeline-header">
+              <h3>AI Coursework Projects</h3>
+              <span class="timeline-date">2022 – 2024</span>
+            </div>
+            <p>Completed hands-on AI coursework projects covering neural networks, natural language processing, and computer vision fundamentals.</p>
+            <div class="timeline-tags"><span>Python</span><span>TensorFlow</span><span>NLP</span></div>
+          </div>
+        </div>
+        <div class="timeline-item timeline-right" data-aos="fade-left">
+          <div class="timeline-dot"><i class="fas fa-cogs"></i></div>
+          <div class="timeline-card glass-card">
+            <div class="timeline-header">
+              <h3>Machine Learning Model Building</h3>
+              <span class="timeline-date">2023 – 2024</span>
+            </div>
+            <p>Designed, trained, and evaluated various ML models for classification and regression tasks using Scikit-learn and Python.</p>
+            <div class="timeline-tags"><span>Scikit-learn</span><span>Pandas</span><span>NumPy</span></div>
+          </div>
+        </div>
+        <div class="timeline-item" data-aos="fade-right">
+          <div class="timeline-dot"><i class="fas fa-chart-line"></i></div>
+          <div class="timeline-card glass-card">
+            <div class="timeline-header">
+              <h3>Data Preprocessing & Analysis</h3>
+              <span class="timeline-date">2023 – Present</span>
+            </div>
+            <p>Cleaned, transformed, and analysed real-world datasets to extract meaningful insights and prepare data for ML pipelines.</p>
+            <div class="timeline-tags"><span>Pandas</span><span>Matplotlib</span><span>Seaborn</span></div>
+          </div>
+        </div>
+        <div class="timeline-item timeline-right" data-aos="fade-left">
+          <div class="timeline-dot"><i class="fas fa-graduation-cap"></i></div>
+          <div class="timeline-card glass-card">
+            <div class="timeline-header">
+              <h3>Supervised Learning Projects</h3>
+              <span class="timeline-date">2024 – Present</span>
+            </div>
+            <p>Applied supervised learning techniques across academic projects — from data collection to model deployment and evaluation.</p>
+            <div class="timeline-tags"><span>Regression</span><span>Classification</span><span>Evaluation</span></div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Projects Section -->
+  <section id="projects" class="projects section">
+    <div class="container">
+      <div class="section-header" data-aos="fade-up">
+        <span class="section-tag">What I've Built</span>
+        <h2 class="section-title">My <span class="gradient-text">Projects</span></h2>
+        <div class="section-line"></div>
+      </div>
+      <div class="projects-grid">
+        <div class="project-card glass-card" data-aos="fade-up" data-aos-delay="100">
+          <div class="project-img"><div class="project-placeholder p1"><i class="fas fa-puzzle-piece"></i></div></div>
+          <div class="project-info">
+            <div class="project-num">01</div>
+            <h3>Problem Solving System</h3>
+            <p>Algorithmic problem-solving platform implementing advanced data structures and optimization algorithms.</p>
+            <div class="project-tech"><span>Python</span><span>Algorithms</span><span>DSA</span></div>
+            <div class="project-links">
+              <a href="#" class="btn-project"><i class="fas fa-external-link-alt"></i> Preview</a>
+              <a href="#" class="btn-project btn-project-outline"><i class="fab fa-github"></i> GitHub</a>
+            </div>
+          </div>
+        </div>
+        <div class="project-card glass-card featured" data-aos="fade-up" data-aos-delay="200">
+          <div class="project-badge">Featured</div>
+          <div class="project-img"><div class="project-placeholder p2"><i class="fas fa-robot"></i></div></div>
+          <div class="project-info">
+            <div class="project-num">02</div>
+            <h3>AI & ML Academic Projects</h3>
+            <p>Collection of machine learning models including classification, regression, and neural networks built for academic research.</p>
+            <div class="project-tech"><span>Python</span><span>Scikit-learn</span><span>TensorFlow</span><span>Pandas</span></div>
+            <div class="project-links">
+              <a href="#" class="btn-project"><i class="fas fa-external-link-alt"></i> Preview</a>
+              <a href="#" class="btn-project btn-project-outline"><i class="fab fa-github"></i> GitHub</a>
+            </div>
+          </div>
+        </div>
+        <div class="project-card glass-card" data-aos="fade-up" data-aos-delay="300">
+          <div class="project-img"><div class="project-placeholder p3"><i class="fas fa-chart-pie"></i></div></div>
+          <div class="project-info">
+            <div class="project-num">03</div>
+            <h3>Data Analysis Projects</h3>
+            <p>Exploratory data analysis and visualization projects uncovering trends and insights from real-world datasets.</p>
+            <div class="project-tech"><span>Pandas</span><span>Matplotlib</span><span>Seaborn</span><span>NumPy</span></div>
+            <div class="project-links">
+              <a href="#" class="btn-project"><i class="fas fa-external-link-alt"></i> Preview</a>
+              <a href="#" class="btn-project btn-project-outline"><i class="fab fa-github"></i> GitHub</a>
+            </div>
+          </div>
+        </div>
+        <div class="project-card glass-card" data-aos="fade-up" data-aos-delay="400">
+          <div class="project-img"><div class="project-placeholder p4"><i class="fas fa-user-circle"></i></div></div>
+          <div class="project-info">
+            <div class="project-num">04</div>
+            <h3>User Persona & App Design Research</h3>
+            <p>UX research project creating detailed user personas and app design prototypes based on user behaviour studies.</p>
+            <div class="project-tech"><span>UX Research</span><span>Figma</span><span>Persona Design</span></div>
+            <div class="project-links">
+              <a href="#" class="btn-project"><i class="fas fa-external-link-alt"></i> Preview</a>
+              <a href="#" class="btn-project btn-project-outline"><i class="fab fa-github"></i> GitHub</a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Education Section -->
+  <section id="education" class="education section">
+    <div class="container">
+      <div class="section-header" data-aos="fade-up">
+        <span class="section-tag">Academic Background</span>
+        <h2 class="section-title">My <span class="gradient-text">Education</span></h2>
+        <div class="section-line"></div>
+      </div>
+      <div class="education-grid">
+        <div class="edu-card glass-card" data-aos="fade-up" data-aos-delay="100">
+          <div class="edu-icon"><i class="fas fa-university"></i></div>
+          <div class="edu-year">2020 – 2025</div>
+          <h3>Bachelor's in AI Engineering</h3>
+          <p class="edu-inst">Pak Austria Fachhochschule, KPK</p>
+          <p class="edu-desc">Focused on machine learning, intelligent systems, data science, and software engineering principles.</p>
+          <div class="edu-badge">In Progress</div>
+        </div>
+        <div class="edu-card glass-card" data-aos="fade-up" data-aos-delay="200">
+          <div class="edu-icon"><i class="fas fa-school"></i></div>
+          <div class="edu-year">2018 – 2020</div>
+          <h3>FSC (Pre-Engineering)</h3>
+          <p class="edu-inst">HITEC College</p>
+          <p class="edu-desc">Studied mathematics, physics, and computer science building a strong analytical and scientific foundation.</p>
+          <div class="edu-badge edu-badge-done">Completed</div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Languages & Hobbies -->
+  <section class="lang-hobbies section">
+    <div class="container">
+      <div class="lh-grid">
+        <div class="lh-block" data-aos="fade-right">
+          <h2 class="section-title">Languages <span class="gradient-text">Spoken</span></h2>
+          <div class="lang-list">
+            <div class="lang-item glass-card"><span class="lang-flag">🇬🇧</span><div><strong>English</strong><small>Professional</small></div><div class="lang-dots"><span class="dot active"></span><span class="dot active"></span><span class="dot active"></span><span class="dot active"></span><span class="dot"></span></div></div>
+            <div class="lang-item glass-card"><span class="lang-flag">🇵🇰</span><div><strong>Urdu</strong><small>Native</small></div><div class="lang-dots"><span class="dot active"></span><span class="dot active"></span><span class="dot active"></span><span class="dot active"></span><span class="dot active"></span></div></div>
+            <div class="lang-item glass-card"><span class="lang-flag">🌄</span><div><strong>Hindko</strong><small>Native</small></div><div class="lang-dots"><span class="dot active"></span><span class="dot active"></span><span class="dot active"></span><span class="dot active"></span><span class="dot active"></span></div></div>
+          </div>
+        </div>
+        <div class="lh-block" data-aos="fade-left">
+          <h2 class="section-title">Hobbies & <span class="gradient-text">Interests</span></h2>
+          <div class="hobbies-list">
+            <div class="hobby-card glass-card"><div class="hobby-icon">🏋️</div><span>Gym & Fitness</span></div>
+            <div class="hobby-card glass-card"><div class="hobby-icon">🏏</div><span>Cricket</span></div>
+            <div class="hobby-card glass-card"><div class="hobby-icon">📚</div><span>Reading Books</span></div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Contact Section -->
+  <section id="contact" class="contact section">
+    <div class="container">
+      <div class="section-header" data-aos="fade-up">
+        <span class="section-tag">Get In Touch</span>
+        <h2 class="section-title">Contact <span class="gradient-text">Me</span></h2>
+        <div class="section-line"></div>
+      </div>
+      <div class="contact-grid">
+        <div class="contact-info" data-aos="fade-right">
+          <p class="contact-intro">Ready to collaborate or have an exciting opportunity? Let's talk!</p>
+          <div class="contact-items">
+            <a href="mailto:Rk8556489@gmail.com" class="contact-item glass-card">
+              <div class="contact-icon"><i class="fas fa-envelope"></i></div>
+              <div><strong>Email</strong><span>Rk8556489@gmail.com</span></div>
+            </a>
+            <a href="tel:+923091824781" class="contact-item glass-card">
+              <div class="contact-icon"><i class="fas fa-phone"></i></div>
+              <div><strong>Phone</strong><span>03091824781</span></div>
+            </a>
+            <div class="contact-item glass-card">
+              <div class="contact-icon"><i class="fas fa-map-marker-alt"></i></div>
+              <div><strong>Location</strong><span>Mansehra, KPK, Pakistan</span></div>
+            </div>
+          </div>
+          <div class="social-links">
+            <a href="#" class="social-btn" id="social-linkedin" aria-label="LinkedIn"><i class="fab fa-linkedin"></i></a>
+            <a href="#" class="social-btn" id="social-github" aria-label="GitHub"><i class="fab fa-github"></i></a>
+            <a href="mailto:Rk8556489@gmail.com" class="social-btn" id="social-email" aria-label="Email"><i class="fas fa-envelope"></i></a>
+          </div>
+        </div>
+        <div class="contact-form-wrap" data-aos="fade-left">
+          <form class="contact-form glass-card" id="contact-form">
+            <div class="form-group">
+              <label for="name">Your Name</label>
+              <div class="input-wrap"><i class="fas fa-user"></i><input type="text" id="name" placeholder="John Doe" required /></div>
+            </div>
+            <div class="form-group">
+              <label for="email">Your Email</label>
+              <div class="input-wrap"><i class="fas fa-envelope"></i><input type="email" id="email" placeholder="john@example.com" required /></div>
+            </div>
+            <div class="form-group">
+              <label for="subject">Subject</label>
+              <div class="input-wrap"><i class="fas fa-tag"></i><input type="text" id="subject" placeholder="Project Inquiry" /></div>
+            </div>
+            <div class="form-group">
+              <label for="message">Message</label>
+              <div class="input-wrap textarea-wrap"><i class="fas fa-comment"></i><textarea id="message" rows="5" placeholder="Tell me about your project..." required></textarea></div>
+            </div>
+            <button type="submit" class="btn-primary btn-full" id="send-btn">
+              <i class="fas fa-paper-plane"></i> Send Message
+            </button>
+            <div class="form-success" id="form-success">
+              <i class="fas fa-check-circle"></i> Message sent successfully!
+            </div>
+          </form>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer class="footer">
+    <div class="footer-grid">
+      <div class="footer-logo"><span class="logo-bracket">&lt;</span>RT<span class="logo-bracket">/&gt;</span></div>
+      <p class="footer-copy">© 2025 Riyan Tahir. Crafted with <span class="heart">♥</span> & AI passion.</p>
+      <div class="footer-links">
+        <a href="#home">Home</a>
+        <a href="#about">About</a>
+        <a href="#projects">Projects</a>
+        <a href="#contact">Contact</a>
+      </div>
+    </div>
+    <div class="footer-glow"></div>
+  </footer>
+
+  <!-- Scripts -->
+  <script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/tsparticles@2.12.0/tsparticles.bundle.min.js"></script>
+  <script src="script.js"></script>
+</body>
+</html>
